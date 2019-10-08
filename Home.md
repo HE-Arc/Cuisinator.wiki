@@ -1,1 +1,1 @@
-Projet d'application web recensant les recettes disponibles en fonction des ingrédients à disposition.
+Projet d'application web recensant les recettes disponibles en fonction de la liste des ingrédients à disposition.
