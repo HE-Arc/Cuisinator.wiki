@@ -1,3 +1,6 @@
-![Accueil](./images/Accueil.png)
-![Accueil](./images/Accueil-preview.png)
-![Accueil](./images/Recette.png)
+Page d'accueil :  
+![Accueil](./images/Accueil.png)  
+En cliquant sur une recette, on affiche ses détails :  
+![Accueil](./images/Accueil-preview.png)  
+Depuis les détails, accès à la page complète de la recette :  
+![Accueil](./images/Recette.png)  
