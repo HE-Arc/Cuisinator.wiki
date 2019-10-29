@@ -1,3 +1,5 @@
+[Maquttes cliquables](./documents/maquettes.pdf)
+  
 Page d'accueil :  
 ![Accueil](./images/Accueil.png)  
 En cliquant sur une recette, on affiche ses détails :  
