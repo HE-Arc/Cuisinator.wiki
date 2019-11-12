@@ -1,10 +1,10 @@
-<svg version="1.1" baseProfile="full" width="343" height="427" viewbox="0 0 343 427" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" style="font-weight:bold; font-size:12pt; font-family:'Calibri', Helvetica, sans-serif;;stroke-width:3;stroke-linejoin:round;stroke-linecap:round">
+<svg version="1.1" baseProfile="full" width="343" height="472" viewbox="0 0 343 472" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" style="font-weight:bold; font-size:12pt; font-family:'Calibri', Helvetica, sans-serif;;stroke-width:3;stroke-linejoin:round;stroke-linecap:round">
   <title >nomnoml</title>
   <desc >[UTILISATEUR|id;pseudo;mdp;mail;role]
-[RECETTE|id;nom;description;photo_name;id_createur]
-[ALIMENT|id;nom;photo_name;id_createur]
+[RECETTE|id;nom;description;nom_photo;id_createur]
+[ALIMENT|id;nom;nom_photo;id_createur]
 [QUANTITE|id_recette;id_aliment;id_unite;qte]
-[UNITE|id;type]
+[UNITE|id;nom;abrv;multiple;type]
 
 [RECETTE]n---1[UTILISATEUR]
 [ALIMENT]n---1[UTILISATEUR]
@@ -42,14 +42,14 @@
   <text x="41.5" y="66" style="fill: #33322E;font-weight:normal;">id</text>
   <text x="41.5" y="81" style="fill: #33322E;font-weight:normal;">nom</text>
   <text x="41.5" y="96" style="fill: #33322E;font-weight:normal;">description</text>
-  <text x="41.5" y="111" style="fill: #33322E;font-weight:normal;">photo_name</text>
+  <text x="41.5" y="111" style="fill: #33322E;font-weight:normal;">nom_photo</text>
   <text x="41.5" y="126" style="fill: #33322E;font-weight:normal;">id_createur</text>
   <rect x="194.5" y="21.5" height="107" width="121" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
   <text x="255" y="43" style="fill: #33322E;text-anchor: middle;">ALIMENT</text>
   <path d="M194.5 52.5 L315.5 52.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
   <text x="202.5" y="74" style="fill: #33322E;font-weight:normal;">id</text>
   <text x="202.5" y="89" style="fill: #33322E;font-weight:normal;">nom</text>
-  <text x="202.5" y="104" style="fill: #33322E;font-weight:normal;">photo_name</text>
+  <text x="202.5" y="104" style="fill: #33322E;font-weight:normal;">nom_photo</text>
   <text x="202.5" y="119" style="fill: #33322E;font-weight:normal;">id_createur</text>
   <rect x="219.5" y="183.5" height="107" width="111" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
   <text x="275" y="205" style="fill: #33322E;text-anchor: middle;">QUANTITE</text>
@@ -58,9 +58,12 @@
   <text x="227.5" y="251" style="fill: #33322E;font-weight:normal;">id_aliment</text>
   <text x="227.5" y="266" style="fill: #33322E;font-weight:normal;">id_unite</text>
   <text x="227.5" y="281" style="fill: #33322E;font-weight:normal;">qte</text>
-  <rect x="243.5" y="337.5" height="77" width="64" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <rect x="229.5" y="337.5" height="122" width="92" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
   <text x="275.5" y="359" style="fill: #33322E;text-anchor: middle;">UNITE</text>
-  <path d="M243.5 368.5 L307.5 368.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
-  <text x="251.5" y="390" style="fill: #33322E;font-weight:normal;">id</text>
-  <text x="251.5" y="405" style="fill: #33322E;font-weight:normal;">type</text>
+  <path d="M229.5 368.5 L321.5 368.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="237.5" y="390" style="fill: #33322E;font-weight:normal;">id</text>
+  <text x="237.5" y="405" style="fill: #33322E;font-weight:normal;">nom</text>
+  <text x="237.5" y="420" style="fill: #33322E;font-weight:normal;">abrv</text>
+  <text x="237.5" y="435" style="fill: #33322E;font-weight:normal;">multiple</text>
+  <text x="237.5" y="450" style="fill: #33322E;font-weight:normal;">type</text>
 </svg>
