@@ -1,4 +1,4 @@
-[Maquttes cliquables](./documents/maquettes.pdf)
+[Maquettes naviguables](./documents/maquettes.pdf)
   
 Page d'accueil :  
 ![Accueil](./images/Accueil.png)  
