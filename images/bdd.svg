@@ -6,17 +6,27 @@
 [QUANTITE|id_recette;id_aliment;id_unite;qte]
 [UNITE|id;type]
 
-[RECETTE]---[UTILISATEUR]
-[ALIMENT]---[UTILISATEUR]
-[RECETTE]---[QUANTITE]
-[ALIMENT]---[QUANTITE]
-[QUANTITE]---[UNITE]
+[RECETTE]n---1[UTILISATEUR]
+[ALIMENT]n---1[UTILISATEUR]
+[RECETTE]1---n[QUANTITE]
+[ALIMENT]n---1[QUANTITE]
+[QUANTITE]n---1[UNITE]
 
 </desc>
+  <text x="71.9" y="155.5" style="fill: #33322E;font-weight:normal;">n</text>
+  <text x="41.4" y="167.5" style="fill: #33322E;font-weight:normal;">1</text>
   <path d="M63.9 135.5 L54 155.5 L58.9 175.5 L58.9 175.5 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <text x="202.5" y="143.3" style="fill: #33322E;font-weight:normal;">n</text>
+  <text x="117" y="167.6" style="fill: #33322E;font-weight:normal;">1</text>
   <path d="M194.5 123.3 L154.5 155.5 L134.5 175.6 L134.5 175.6 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <text x="137" y="143.3" style="fill: #33322E;font-weight:normal;">1</text>
+  <text x="229.8" y="175" style="fill: #33322E;font-weight:normal;">n</text>
   <path d="M154.5 123.3 L194.5 155.5 L221.8 183 L221.8 183 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <text x="263.9" y="148" style="fill: #33322E;font-weight:normal;">n</text>
+  <text x="296.2" y="175" style="fill: #33322E;font-weight:normal;">1</text>
   <path d="M281.4 128 L295 155.5 L288.2 183 L288.2 183 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <text x="283" y="310" style="fill: #33322E;font-weight:normal;">n</text>
+  <text x="257.5" y="329.5" style="fill: #33322E;font-weight:normal;">1</text>
   <path d="M275 290 L275 317.5 L275 337.5 L275 337.5 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
   <rect x="13.5" y="175.5" height="122" width="121" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
   <text x="74" y="197" style="fill: #33322E;text-anchor: middle;">UTILISATEUR</text>
