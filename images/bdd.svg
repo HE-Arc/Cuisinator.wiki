@@ -9,7 +9,7 @@
 [RECETTE]n---1[UTILISATEUR]
 [ALIMENT]n---1[UTILISATEUR]
 [RECETTE]1---n[QUANTITE]
-[ALIMENT]n---1[QUANTITE]
+[ALIMENT]1---n[QUANTITE]
 [QUANTITE]n---1[UNITE]
 
 </desc>
@@ -22,8 +22,8 @@
   <text x="137" y="143.3" style="fill: #33322E;font-weight:normal;">1</text>
   <text x="229.8" y="175" style="fill: #33322E;font-weight:normal;">n</text>
   <path d="M154.5 123.3 L194.5 155.5 L221.8 183 L221.8 183 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
-  <text x="263.9" y="148" style="fill: #33322E;font-weight:normal;">n</text>
-  <text x="296.2" y="175" style="fill: #33322E;font-weight:normal;">1</text>
+  <text x="263.9" y="148" style="fill: #33322E;font-weight:normal;">1</text>
+  <text x="296.2" y="175" style="fill: #33322E;font-weight:normal;">n</text>
   <path d="M281.4 128 L295 155.5 L288.2 183 L288.2 183 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
   <text x="283" y="310" style="fill: #33322E;font-weight:normal;">n</text>
   <text x="257.5" y="329.5" style="fill: #33322E;font-weight:normal;">1</text>
